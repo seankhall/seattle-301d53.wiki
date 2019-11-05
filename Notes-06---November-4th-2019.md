@@ -32,12 +32,12 @@ image placement
 ### Demo Code
 ```'use strict';
 
-note: npm packages - 3rd party
+// npm packages - 3rd party
 require('dotenv').conFig()
 const express = require('express');
 const cors = require('cors');
 
-note: application constant
+// application constant
 const app = express();
 const PORT = process.env.PORT || 3000;
 
@@ -46,7 +46,7 @@ response.send('cool data from the /cool route');
 });
 
 app.get('/location', (request, response) => {
-note: send the users current location back to them
+// send the users current location back to them
 const geoData = require('./data/geo.json');
 const city = request.query.data;
 const locationData = new Location(city, geoDat);
