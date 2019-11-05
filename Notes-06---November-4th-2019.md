@@ -9,7 +9,8 @@
    * res -> response
    * R. E. S. T. -> representational state transfer
       * used to communicate over http
-image placement
+   * ![WRRC Example Image](https://codefellows.slack.com/files/U0BLDGJN7/FPXF8AC0Z/wrrc.png)
+
 ## Intro to Node & Express
    * how do I write asynchronous code? -> instead, ask how do I make an asynchronous request?
 ## Demo
