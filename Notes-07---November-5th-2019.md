@@ -181,5 +181,3 @@ function errorHandler(error, request, response) {
 
 app.listen( PORT, () => console.log(`App up on ${PORT}`));
 ```
-
-## Lab Preview
